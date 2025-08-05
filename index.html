@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon 2025</title>
+</head>
+<body>
+  <title>Pokemones Mamones</title>
+  <style>
+    body {
+      background-color: #8b8b8a;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 36px;
+    }
+
+    ul.pokemon-list {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      margin: 40px auto;
+    }
+
+    li.card {
+      background-color: white;
+      border: 2px solid black;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .card img {
+      width: 100px;
+      height: auto;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .card-content {
+      flex: 1;
+    }
+
+    .card-content h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .description {
+      font-size: 14px;
+      color: #333;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+
+  <h1>Pokemones Mamones</h1>
+  <ul class="pokemon-list">
+    <li class="card">
+      <img src="https://img.pokemondb.net/artwork/large/pikachu.jpg" alt="Pikachu"
+           onmouseenter="playSound('pikachuSound')"
+           onmouseleave="stopSound('pikachuSound')" />
+      <div class="card-content">
+        <h2>Pikachu</h2>
+        <div class="description">Tipo Eléctrico. ¡Pika pika!</div>
+        <audio id="pikachuSound" src="Sounds/pikachusounds.mp3"></audio>
+      </div>
+    </li>
+    <li class="card">
+      <img src="https://img.pokemondb.net/artwork/large/charizard.jpg" alt="Charizard"
+           onmouseenter="playSound('charizardSound')"
+           onmouseleave="stopSound('charizardSound')" />
+      <div class="card-content">
+        <h2>Charizard</h2>
+        <div class="description">Tipo Fuego/Volador. ¡Charrr!</div>
+        <audio id="charizardSound" src="Sounds/charizardsound.mp3"></audio>
+      </div>
+    </li>
+    <li class="card">
+      <img src="https://img.pokemondb.net/artwork/large/charmander.jpg" alt="Charmander"
+           onmouseenter="playSound('charmanderSound')"
+           onmouseleave="stopSound('charmanderSound')" />
+      <div class="card-content">
+        <h2>Charmander</h2>
+        <div class="description">Tipo Fuego. ¡Char char!</div>
+        <audio id="charmanderSound" src="Sounds/charmandersound.mp3"></audio>
+      </div>
+    </li>
+    <li class="card">
+      <img src="https://img.pokemondb.net/artwork/large/bulbasaur.jpg" alt="Bulbasaur"
+           onmouseenter="playSound('bulbasaurSound')"
+           onmouseleave="stopSound('bulbasaurSound')" />
+      <div class="card-content">
+        <h2>Bulbasaur</h2>
+        <div class="description">Tipo Planta/Veneno. ¡Bulba!</div>
+        <audio id="bulbasaurSound" src="Sounds/bulbasaursound.mp3"></audio>
+      </div>
+    </li>
+    <li class="card">
+      <img src="https://img.pokemondb.net/artwork/large/mewtwo.jpg" alt="Mewtwo"
+           onmouseenter="playSound('mewtwoSound')"
+           onmouseleave="stopSound('mewtwoSound')" />
+      <div class="card-content">
+        <h2>Mewtwo</h2>
+        <div class="description">Tipo Psíquico. ¡Mewtwo habla telepáticamente!</div>
+        <audio id="mewtwoSound" src="Sounds/mewtwosound.mp3"></audio>
+      </div>
+    </li>
+  </ul>
+
+  <script>
+    function playSound(id) {
+      const audio = document.getElementById(id);
+      audio.currentTime = 0;
+      audio.play();
+    }
+
+    function stopSound(id) {
+      const audio = document.getElementById(id);
+      audio.pause();
+      audio.currentTime = 0;
+    }
+  </script>
+</body>
+</html>
